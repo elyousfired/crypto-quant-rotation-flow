@@ -1,20 +1,38 @@
 {
   "active_trades": [
     {
-      "trade_id": "TRADE-MORPHO-1796578093",
+      "trade_id": "TRADE-STRK-1796600310",
+      "symbol": "STRK",
+      "name": "Starknet",
+      "sector": "Layer 2 & Modular",
+      "sector_color": "#06B6D4",
+      "entry_time": "2026-12-06 23:38 UTC",
+      "entry_price": 0.058296,
+      "current_price": 0.058296,
+      "unrealized_pnl_pct": 0.0,
+      "max_gain_pct": 0.0,
+      "tp1_price": 0.06674892,
+      "tp2_price": 0.07345296,
+      "sl_price": 0.05450676,
+      "active_sl_price": 0.05450676,
+      "tp1_hit": false,
+      "status": "ACTIVE"
+    },
+    {
+      "trade_id": "TRADE-MORPHO-1796600310",
       "symbol": "MORPHO",
       "name": "Morpho",
       "sector": "DeFi & Yield",
       "sector_color": "#10B981",
-      "entry_time": "2026-12-06 17:28 UTC",
-      "entry_price": 1.23,
-      "current_price": 1.23,
+      "entry_time": "2026-12-06 23:38 UTC",
+      "entry_price": 1.24,
+      "current_price": 1.24,
       "unrealized_pnl_pct": 0.0,
       "max_gain_pct": 0.0,
-      "tp1_price": 1.40835,
-      "tp2_price": 1.5498,
-      "sl_price": 1.15005,
-      "active_sl_price": 1.15005,
+      "tp1_price": 1.4198,
+      "tp2_price": 1.5624,
+      "sl_price": 1.1594,
+      "active_sl_price": 1.1594,
       "tp1_hit": false,
       "status": "ACTIVE"
     }
@@ -22,19 +40,19 @@
   "closed_trades": [],
   "pnl_history": [
     {
-      "timestamp": "2026-12-06 17:28 UTC",
+      "timestamp": "2026-12-06 23:38 UTC",
       "cumulative_pnl": 0.0,
       "event": "LIVE_BASELINE_START"
     },
     {
-      "timestamp": "2026-12-06 17:28 UTC",
+      "timestamp": "2026-12-06 23:38 UTC",
       "cumulative_pnl": 0,
       "event": "START"
     }
   ],
   "stats": {
     "total_trades": 0,
-    "active_trades_count": 1,
+    "active_trades_count": 2,
     "winning_trades": 0,
     "losing_trades": 0,
     "win_rate": 0.0,
